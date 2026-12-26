@@ -1,0 +1,17 @@
+n=4: chi>=5 cycle-pair-free exists? False {'iters': 1, 'rows': 15, 'seconds': 0.0}
+  n=5 K=4 iter 1: 10 edges, +6 cycle-pair rows
+n=5: chi>=5 cycle-pair-free exists? False {'iters': 2, 'rows': 57, 'seconds': 0.0}
+  n=6 K=4 iter 1: 10 edges, +6 cycle-pair rows
+  n=6 K=4 iter 2: 10 edges, +6 cycle-pair rows
+  n=6 K=4 iter 3: 10 edges, +6 cycle-pair rows
+  n=6 K=4 iter 4: 10 edges, +6 cycle-pair rows
+  n=6 K=4 iter 5: 10 edges, +6 cycle-pair rows
+  n=6 K=4 iter 6: 10 edges, +6 cycle-pair rows
+n=6: chi>=5 cycle-pair-free exists? False {'iters': 7, 'rows': 223, 'seconds': 0.5}
+n=7: witness chi=5, no cycle pair
+  n=8 K=5 iter 1: 15 edges, +126 cycle-pair rows
+  n=8 K=5 iter 2: 15 edges, +126 cycle-pair rows
+  n=8 K=5 iter 3: 15 edges, +126 cycle-pair rows
+  n=8 K=5 iter 4: 15 edges, +126 cycle-pair rows
+n=8: chi>=6 cycle-pair-free exists? False {'iters': 5, 'rows': 4349, 'seconds': 21.0}
+G(4..8) = [4, 4, 4, 5, 5]
