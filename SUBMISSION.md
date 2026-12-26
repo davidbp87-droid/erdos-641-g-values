@@ -7,7 +7,7 @@ on the same vertex set. Method: MILP/CEGAR infeasibility certificates
 force for n<=6 and negative controls included. Prior work declared:
 Janzer–Steiner–Sudakov arXiv:2410.02437 (the asymptotic answer is no);
 the edge-extremal sibling is #585/A402994, a different function.
-Repository: TO BE FILLED ON PUBLICATION.
+Repository: https://github.com/davidbp87-droid/erdos-641-g-values
 
 ## Consent and disclosure
 
